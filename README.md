@@ -1,4 +1,4 @@
-# mslondon2012extract
+# Mario & Sonic at the London 2012 Olympic Games (3DS) – fs_data.cpk extractor
 
 All-in-one extractor for **Mario & Sonic at the London 2012 Olympic Games**
 (Nintendo 3DS). One command turns the game's `fs_data.cpk` into a tree of
